@@ -7,10 +7,10 @@
 
 ## 预览 / Preview
 
-<!-- CN: Marketplace 需要公网 https 图片；推送到 GitHub 后下图即可正常显示。 -->
-<!-- EN: Marketplace requires a public https image URL; the preview works after you push this repo to GitHub. -->
+<!-- Marketplace 需要公网 https 图片；代码推送到下面仓库的 main 分支后显示正常。 -->
+<!-- Marketplace needs a public https image; works after this repo is on GitHub (main). -->
 
-![Theme Preview](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/tough-guy-pink/main/images/ScreenShot.png)
+![Theme Preview](https://raw.githubusercontent.com/simongu-mullenlowe/tough-guy-pink/main/images/ScreenShot.png)
 
 ---
 
@@ -32,59 +32,52 @@
 
 ## 仓库与本地开发 / Repository & local development
 
-**中文：** 本目录即扩展根目录（与 [VS Code 主题扩展示例](https://github.com/microsoft/vscode-extension-samples) 一致：`package.json` 与 `themes/` 位于仓库根目录）。请用 VS Code / Cursor **打开本文件夹**（包含 `package.json` 的那一层），按 **F5** 可启动 Extension Development Host 预览主题。
+**中文：** 本目录即扩展根目录（与 [VS Code 主题扩展示例](https://github.com/microsoft/vscode-extension-samples) 一致）。用 VS Code / Cursor **打开本文件夹**，按 **F5** 可启动 Extension Development Host 预览主题。
 
-**English:** This folder is the extension root (same layout as the [VS Code theme sample](https://github.com/microsoft/vscode-extension-samples): `package.json` and `themes/` at the repo root). Open **this folder** in VS Code / Cursor (the directory that contains `package.json`) and press **F5** to launch the Extension Development Host.
+**English:** This folder is the extension root (same layout as the [VS Code theme sample](https://github.com/microsoft/vscode-extension-samples)). Open **this folder** and press **F5** to launch the Extension Development Host.
 
 ```bash
 # 在扩展根目录执行 / Run in the extension root
 npx @vscode/vsce package
 ```
 
-**中文：** 会生成 `tough-guy-pink-<version>.vsix`，可在 VS Code 中通过 **Install from VSIX...** 安装。  
-**English:** This produces `tough-guy-pink-<version>.vsix`, which you can install via **Install from VSIX...** in VS Code.
+**中文：** 会生成 `tough-guy-pink-<version>.vsix`，可通过 **Install from VSIX...** 安装。  
+**English:** Produces `tough-guy-pink-<version>.vsix`; install via **Install from VSIX...**.
 
-### GitHub 用户名与 Marketplace 发布者 / GitHub vs Marketplace publisher
-
-**中文：** 这是两套互不相干的 ID：  
-- **GitHub**：个人资料页 URL 里的用户名（建议全小写），用于 `repository`、预览图 `raw.githubusercontent.com/...`、`git remote`。请把下面所有 **`YOUR_GITHUB_USERNAME`** 换成你的真实 GitHub 用户名。  
-- **Marketplace `publisher`**：在 [发布者管理页](https://marketplace.visualstudio.com/manage) 上的 **Publisher ID**。若你**不是** `SimonGu`，请打开 `package.json` 把 `"publisher"` 改成你的发布者 ID（已上架扩展的 ID 不要随便改，否则会变成“另一个扩展”）。
-
-**English:** These are two different identifiers:  
-- **GitHub:** the username in your profile URL (often lowercase), used for `repository`, the README preview image URL, and `git remote`. Replace every **`YOUR_GITHUB_USERNAME`** below with yours.  
-- **Marketplace `publisher`:** your **Publisher ID** on the [publisher management](https://marketplace.visualstudio.com/manage) page. If you are **not** `SimonGu`, set `"publisher"` in `package.json` accordingly (do not change it lightly if the extension is already published under another ID).
-
-### 首次推送到 GitHub / First push to GitHub
+### GitHub 与 Marketplace 两套 ID / GitHub vs Marketplace
 
 **中文：**
 
-1. 将全文 **`YOUR_GITHUB_USERNAME`**（含 `package.json`、本页预览图 URL）替换为你的 GitHub 用户名。  
-2. 在 GitHub 新建仓库 **`YOUR_GITHUB_USERNAME/tough-guy-pink`**（仓库名可改，但要与 `repository.url` 一致）。  
-3. 在本目录执行下方命令（HTTPS 或 SSH 二选一）。
+- **GitHub 用户名：** `simongu-mullenlowe` → 源码仓库：<https://github.com/simongu-mullenlowe/tough-guy-pink>  
+- **Marketplace 发布者 ID：** `SimonGu`（`package.json` 的 `publisher`），与 GitHub 用户名可以不同；展示名称仍可用 “Simon Gu” 等。
 
 **English:**
 
-1. Replace **`YOUR_GITHUB_USERNAME`** everywhere (including `package.json` and the preview image URL above).  
-2. Create **`YOUR_GITHUB_USERNAME/tough-guy-pink`** on GitHub (you may change the repo name, but keep URLs in sync).  
-3. Run the commands below (HTTPS or SSH).
+- **GitHub username:** `simongu-mullenlowe` → source repo: <https://github.com/simongu-mullenlowe/tough-guy-pink>  
+- **Marketplace publisher ID:** `SimonGu` (`publisher` in `package.json`); this can differ from your GitHub username. Display name can still be “Simon Gu”, etc.
+
+### 首次推送到 GitHub / First push to GitHub
+
+**中文：** 在 GitHub 创建空仓库 **`simongu-mullenlowe/tough-guy-pink`**（不要勾选自动添加 README，以免与本地提交冲突），然后在本目录执行：
+
+**English:** Create an empty GitHub repo **`simongu-mullenlowe/tough-guy-pink`** (do not add a README on GitHub if you already have local commits), then run:
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit: tough-guy-pink theme"
 git branch -M main
-# HTTPS:
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/tough-guy-pink.git
-# 或 SSH / or SSH:
-# git remote add origin git@github.com:YOUR_GITHUB_USERNAME/tough-guy-pink.git
+git remote add origin git@github.com:simongu-mullenlowe/tough-guy-pink.git
+# 或 HTTPS / or HTTPS:
+# git remote add origin https://github.com/simongu-mullenlowe/tough-guy-pink.git
 git push -u origin main
 ```
 
+若尚未 `git init`，可先：`git init && git add . && git commit -m "Initial commit"` 再执行上面三行。  
+**English:** If you have not run `git init` yet: `git init && git add . && git commit -m "Initial commit"` then the lines above.
+
 ### 发布 Marketplace / Publishing to the Marketplace
 
-**中文：** 每次上传前请将 `package.json` 的 `version` **递增**（例如 `0.0.6` → `0.0.7`），否则通常会提示版本已存在；也可使用 `vsce publish patch`。若 fork 本仓库自行发布，请把 `publisher` 改成你在 [Marketplace](https://marketplace.visualstudio.com/manage) 的发布者 ID。
+**中文：** 每次上传前递增 `package.json` 的 `version`（例如 `0.0.6` → `0.0.7`），或使用 `vsce publish patch`。
 
-**English:** Bump `version` in `package.json` before each upload (e.g. `0.0.6` → `0.0.7`), or the Marketplace will reject duplicate versions; you can also use `vsce publish patch`. If you fork and publish under your own account, change `publisher` to your ID on the [publisher management](https://marketplace.visualstudio.com/manage) page.
+**English:** Bump `version` before each upload (e.g. `0.0.6` → `0.0.7`), or use `vsce publish patch`.
 
 ---
 
