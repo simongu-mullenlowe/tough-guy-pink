@@ -1,0 +1,38 @@
+{
+  "name": "tough-guy-pink",
+  "displayName": "猛男粉 (Tough Guy Pink)",
+  "description": "深色主题：深蓝背景与粉系配色，适用于 VS Code 与 Cursor。 | Dark theme: deep navy background with pink accents for VS Code and Cursor.",
+  "icon": "images/icon.png",
+  "publisher": "SimonGu",
+  "version": "0.0.6",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimonGu/tough-guy-pink.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SimonGu/tough-guy-pink/issues"
+  },
+  "keywords": [
+    "theme",
+    "dark",
+    "pink",
+    "color-theme"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "猛男粉 (Tough Guy Pink) - Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/my-dark-color-theme.json"
+      }
+    ]
+  }
+}
+
