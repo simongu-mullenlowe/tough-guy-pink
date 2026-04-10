@@ -10,7 +10,7 @@
 <!-- CN: Marketplace 需要公网 https 图片；推送到 GitHub 后下图即可正常显示。 -->
 <!-- EN: Marketplace requires a public https image URL; the preview works after you push this repo to GitHub. -->
 
-![Theme Preview](https://raw.githubusercontent.com/SimonGu/tough-guy-pink/main/images/ScreenShot.png)
+![Theme Preview](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/tough-guy-pink/main/images/ScreenShot.png)
 
 ---
 
@@ -44,29 +44,41 @@ npx @vscode/vsce package
 **中文：** 会生成 `tough-guy-pink-<version>.vsix`，可在 VS Code 中通过 **Install from VSIX...** 安装。  
 **English:** This produces `tough-guy-pink-<version>.vsix`, which you can install via **Install from VSIX...** in VS Code.
 
+### GitHub 用户名与 Marketplace 发布者 / GitHub vs Marketplace publisher
+
+**中文：** 这是两套互不相干的 ID：  
+- **GitHub**：个人资料页 URL 里的用户名（建议全小写），用于 `repository`、预览图 `raw.githubusercontent.com/...`、`git remote`。请把下面所有 **`YOUR_GITHUB_USERNAME`** 换成你的真实 GitHub 用户名。  
+- **Marketplace `publisher`**：在 [发布者管理页](https://marketplace.visualstudio.com/manage) 上的 **Publisher ID**。若你**不是** `SimonGu`，请打开 `package.json` 把 `"publisher"` 改成你的发布者 ID（已上架扩展的 ID 不要随便改，否则会变成“另一个扩展”）。
+
+**English:** These are two different identifiers:  
+- **GitHub:** the username in your profile URL (often lowercase), used for `repository`, the README preview image URL, and `git remote`. Replace every **`YOUR_GITHUB_USERNAME`** below with yours.  
+- **Marketplace `publisher`:** your **Publisher ID** on the [publisher management](https://marketplace.visualstudio.com/manage) page. If you are **not** `SimonGu`, set `"publisher"` in `package.json` accordingly (do not change it lightly if the extension is already published under another ID).
+
 ### 首次推送到 GitHub / First push to GitHub
 
 **中文：**
 
-1. 在 GitHub 新建仓库 **`SimonGu/tough-guy-pink`**（或与 `package.json` 里 `repository.url` 一致）。
-2. 在本目录执行下方命令。
+1. 将全文 **`YOUR_GITHUB_USERNAME`**（含 `package.json`、本页预览图 URL）替换为你的 GitHub 用户名。  
+2. 在 GitHub 新建仓库 **`YOUR_GITHUB_USERNAME/tough-guy-pink`**（仓库名可改，但要与 `repository.url` 一致）。  
+3. 在本目录执行下方命令（HTTPS 或 SSH 二选一）。
 
 **English:**
 
-1. Create a GitHub repo **`SimonGu/tough-guy-pink`** (or match `repository.url` in `package.json`).
-2. Run the commands below in this directory.
+1. Replace **`YOUR_GITHUB_USERNAME`** everywhere (including `package.json` and the preview image URL above).  
+2. Create **`YOUR_GITHUB_USERNAME/tough-guy-pink`** on GitHub (you may change the repo name, but keep URLs in sync).  
+3. Run the commands below (HTTPS or SSH).
 
 ```bash
 git init
 git add .
 git commit -m "Initial commit: tough-guy-pink theme"
 git branch -M main
-git remote add origin https://github.com/SimonGu/tough-guy-pink.git
+# HTTPS:
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/tough-guy-pink.git
+# 或 SSH / or SSH:
+# git remote add origin git@github.com:YOUR_GITHUB_USERNAME/tough-guy-pink.git
 git push -u origin main
 ```
-
-**中文：** 若仓库名或用户名不同，请同时修改 `package.json` 的 `repository` / `bugs`，以及预览图里的 `raw.githubusercontent.com/...` 路径。  
-**English:** If your username or repo name differs, update `repository` / `bugs` in `package.json` and the `raw.githubusercontent.com/...` URL in the preview above.
 
 ### 发布 Marketplace / Publishing to the Marketplace
 
