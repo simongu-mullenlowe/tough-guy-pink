@@ -12,7 +12,7 @@ The screenshot is served from a **public HTTPS URL** (GitHub `raw`) so it displa
 
 1. Open the Command Palette: `Cmd+Shift+P` (macOS) or `Ctrl+Shift+P` (Windows / Linux)
 2. Run **Preferences: Color Theme**
-3. Pick **猛男粉 (Tough Guy Pink) - Dark**
+3. Pick **猛男粉 (Tough Guy Pink) - Dark** or **猛男粉 (Tough Guy Pink) - Light**
 
 ## Development
 
@@ -57,7 +57,7 @@ MIT
 
 **预览：** 上图使用 GitHub `raw` 的 HTTPS 直链，保证 Marketplace 详情页能显示；请勿改为相对路径以免裂图。
 
-**使用：** 命令面板 → **Preferences: Color Theme** → 选择 **猛男粉 (Tough Guy Pink) - Dark**。
+**使用：** 命令面板 → **Preferences: Color Theme** → 选择 **猛男粉 (Tough Guy Pink) - Dark** 或 **Light**。
 
 **开发：** 本目录即扩展根目录，按 **F5** 可调试。执行 `npx @vscode/vsce package` 生成 `.vsix`。
 

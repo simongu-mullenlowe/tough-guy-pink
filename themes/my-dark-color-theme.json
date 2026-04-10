@@ -25,6 +25,13 @@
     "minimap.selectionHighlight": "#FF85BB88",
     "editor.wordHighlightBackground": "#FF85BB1F",
     "editor.wordHighlightStrongBackground": "#FF85BB2B",
+    "editor.wordHighlightBorder": "#7AD7FFCC",
+    "editor.wordHighlightStrongBorder": "#FFD166CC",
+    "editor.wordHighlightTextBackground": "#7AD7FF26",
+    "editor.wordHighlightTextBorder": "#7AD7FFE6",
+
+    "editor.symbolHighlightBackground": "#C7B6FF24",
+    "editor.symbolHighlightBorder": "#C7B6FFE6",
 
     "editor.findMatchBackground": "#FFD16640",
     "editor.findMatchHighlightBackground": "#FFD16626",
@@ -36,8 +43,29 @@
     "editorWhitespace.foreground": "#FFCEE31F",
     "editorRuler.foreground": "#FFCEE320",
 
-    "editorBracketMatch.background": "#FF85BB26",
-    "editorBracketMatch.border": "#FF85BB80",
+    "editorBracketMatch.background": "#FF85BB66",
+    "editorBracketMatch.border": "#FF85BBFF",
+
+    "editorBracketHighlight.foreground1": "#FF85BB",
+    "editorBracketHighlight.foreground2": "#7AD7FF",
+    "editorBracketHighlight.foreground3": "#FFD166",
+    "editorBracketHighlight.foreground4": "#A6FFCB",
+    "editorBracketHighlight.foreground5": "#C7B6FF",
+    "editorBracketHighlight.foreground6": "#FF5C7A",
+
+    "editorBracketPairGuide.background1": "#FF85BB2B",
+    "editorBracketPairGuide.background2": "#7AD7FF2B",
+    "editorBracketPairGuide.background3": "#FFD1662B",
+    "editorBracketPairGuide.background4": "#A6FFCB2B",
+    "editorBracketPairGuide.background5": "#C7B6FF2B",
+    "editorBracketPairGuide.background6": "#FF5C7A2B",
+
+    "editorBracketPairGuide.activeBackground1": "#FF85BBCC",
+    "editorBracketPairGuide.activeBackground2": "#7AD7FFCC",
+    "editorBracketPairGuide.activeBackground3": "#FFD166CC",
+    "editorBracketPairGuide.activeBackground4": "#A6FFCBCC",
+    "editorBracketPairGuide.activeBackground5": "#C7B6FFCC",
+    "editorBracketPairGuide.activeBackground6": "#FF5C7ACC",
 
     "editorGutter.background": "#011238",
     "editorGutter.addedBackground": "#3DFFB033",
@@ -124,7 +152,65 @@
     {
       "name": "Comments",
       "scope": ["comment", "punctuation.definition.comment"],
-      "settings": { "foreground": "#FFCEE380", "fontStyle": "italic" }
+      "settings": { "foreground": "#FFCEE366", "fontStyle": "italic" }
+    },
+    {
+      "name": "HTML/XML Tag Name",
+      "scope": [
+        "entity.name.tag",
+        "entity.name.tag.html",
+        "entity.name.tag.xml",
+        "meta.tag entity.name.tag"
+      ],
+      "settings": { "foreground": "#FF85BB", "background": "#FF85BB14" }
+    },
+    {
+      "name": "HTML/XML Tag Punctuation",
+      "scope": [
+        "punctuation.definition.tag",
+        "meta.tag punctuation.definition.tag",
+        "punctuation.separator.key-value.html",
+        "punctuation.separator.key-value"
+      ],
+      "settings": { "foreground": "#FF85BB" }
+    },
+    {
+      "name": "HTML/XML Attribute Name",
+      "scope": [
+        "entity.other.attribute-name",
+        "entity.other.attribute-name.html",
+        "meta.attribute-name",
+        "meta.tag entity.other.attribute-name"
+      ],
+      "settings": { "foreground": "#FFD166" }
+    },
+    {
+      "name": "HTML/XML Attribute Value",
+      "scope": [
+        "string.quoted.double.html",
+        "string.quoted.single.html",
+        "meta.attribute-with-value string.quoted",
+        "meta.tag string.quoted"
+      ],
+      "settings": { "foreground": "#7AF7E3" }
+    },
+    {
+      "name": "HTML/XML Attribute Quote",
+      "scope": [
+        "punctuation.definition.string.begin.html",
+        "punctuation.definition.string.end.html",
+        "meta.tag punctuation.definition.string"
+      ],
+      "settings": { "foreground": "#FF85BB" }
+    },
+    {
+      "name": "HTML Text Content",
+      "scope": [
+        "text.html.basic",
+        "meta.tag.inline.any.html",
+        "text.html.derivative"
+      ],
+      "settings": { "foreground": "#FFCEE3" }
     },
     {
       "name": "Strings",

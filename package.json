@@ -4,7 +4,7 @@
   "description": "Dark color theme for VS Code / Cursor — deep navy & pink accents. 深色主题：深蓝背景与粉系强调。",
   "icon": "images/icon.png",
   "publisher": "SimonGu",
-  "version": "0.0.8",
+  "version": "0.0.30",
   "license": "MIT",
   "galleryBanner": {
     "color": "#011238",
@@ -20,6 +20,7 @@
   "keywords": [
     "theme",
     "dark",
+    "light",
     "pink",
     "color-theme"
   ],
@@ -35,6 +36,11 @@
         "label": "猛男粉 (Tough Guy Pink) - Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/my-dark-color-theme.json"
+      },
+      {
+        "label": "猛男粉 (Tough Guy Pink) - Light",
+        "uiTheme": "vs",
+        "path": "./themes/my-light-color-theme.json"
       }
     ]
   }
