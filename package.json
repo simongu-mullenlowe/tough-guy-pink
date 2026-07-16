@@ -4,7 +4,7 @@
   "description": "Dark color theme for VS Code / Cursor — deep navy & pink accents. 深色主题：深蓝背景与粉系强调。",
   "icon": "images/icon.png",
   "publisher": "SimonGu",
-  "version": "0.0.30",
+  "version": "0.0.31",
   "license": "MIT",
   "galleryBanner": {
     "color": "#011238",

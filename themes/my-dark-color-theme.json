@@ -168,6 +168,10 @@
       "name": "HTML/XML Tag Punctuation",
       "scope": [
         "punctuation.definition.tag",
+        "punctuation.definition.tag.begin",
+        "punctuation.definition.tag.end",
+        "punctuation.definition.tag.begin.html",
+        "punctuation.definition.tag.end.html",
         "meta.tag punctuation.definition.tag",
         "punctuation.separator.key-value.html",
         "punctuation.separator.key-value"
@@ -255,7 +259,7 @@
     {
       "name": "Invalid",
       "scope": ["invalid", "invalid.illegal"],
-      "settings": { "foreground": "#011238", "background": "#FF5C7A" }
+      "settings": { "foreground": "#FFCEE3", "background": "#FF5C7A" }
     }
   ]
 }
